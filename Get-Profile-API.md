@@ -25,7 +25,7 @@ Requires JWT
 | Parameter |   Type  | Description |
 | --- | --- | --- |
 | name | string | Name of the user accessing the profile page. |
-| jobTitle | string | Job title of the user if he is a job seeker, else N/A |
+| jobTitle | string | Job title of the user if he is a job seeker |
 | image | string | URL of the user's profile picture |
 | about | string | Brief description of the user's profile |
 | workingExperience | array | See below |
