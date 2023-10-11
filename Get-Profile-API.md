@@ -25,6 +25,7 @@ Requires JWT
 | Parameter |   Type  | Description |
 | --- | --- | --- |
 | name | string | Name of the user accessing the profile page. |
+| seeking | string | Open to Jobs or Not Seeking |
 | jobTitle | string | Job title of the user if he is a job seeker |
 | image | string | URL of the user's profile picture |
 | about | string | Brief description of the user's profile |
@@ -43,6 +44,7 @@ Requires JWT
 ```
 {
   "name": "Andrew Tan",
+  "seeking": "Open to Jobs",
   "jobTitle": "Assistant Engineer",
   "image": "url",
   "about": "Job seeker with 10 years experience in programming",
