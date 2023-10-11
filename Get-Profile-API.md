@@ -24,6 +24,7 @@ Requires JWT
 ### Response Parameters
 | Parameter |   Type  | Description |
 | --- | --- | --- |
+| id | long | User ID |
 | name | string | Name of the user accessing the profile page. |
 | seeking | string | True if open to jobs or false if not seeking |
 | jobTitle | string | Job title of the user if he is a job seeker |
@@ -43,6 +44,7 @@ Requires JWT
 ### _Example Response_
 ```
 {
+  "id": 1,
   "name": "Andrew Tan",
   "seeking": true,
   "jobTitle": "Assistant Engineer",
